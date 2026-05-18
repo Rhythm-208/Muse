@@ -1,0 +1,14 @@
+{% extends 'layout.html' %}
+
+{% block title %}
+Muse
+{% endblock %}
+
+{% block content %}
+<h1 class = "text-center mt-4">Welcome to MUSE </h1>
+<div class="d-flex justify-content-center gap-3 mt-4">
+<a href = "{% url 'upload' %}" class="btn btn-primary m-2 align-center">Compare</a>
+<a href = "{% url 'prev' %}" class="btn btn-primary m-2 align-center">History</a>
+</div>
+
+{% endblock %}

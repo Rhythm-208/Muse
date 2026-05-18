@@ -1,0 +1,36 @@
+
+
+{% extends 'layout.html' %}
+
+{% block title %}
+Similarity score calculator
+{% endblock %}
+
+
+{% block content %}
+<h1>
+    Similarity score calculator
+</h1>
+<h2>
+    Please insert the Drawings
+</h2>
+
+<form method = "post" enctype="multipart/form-data" class = "form">
+        {% csrf_token %}
+        {{form.as_p}}
+        <button type = "submit" class = "btn btn-warning">Submit</button>
+</form>
+
+<a href = "{% url 'home' %}" >Back to home page</a>
+
+
+
+
+{% endblock %}
+
+
+
+
+
+
+
